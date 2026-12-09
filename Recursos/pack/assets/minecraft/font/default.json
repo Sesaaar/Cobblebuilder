@@ -1,0 +1,64 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "cobblebuilder:gui/menu_party.png",
+      "ascent": 13,
+      "height": 256,
+      "chars": [
+        "\ue901"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobblebuilder:gui/menu_editor.png",
+      "ascent": 13,
+      "height": 256,
+      "chars": [
+        "\ue902"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobblebuilder:gui/menu_size.png",
+      "ascent": 13,
+      "height": 256,
+      "chars": [
+        "\ue903"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobblebuilder:gui/menu_ivs.png",
+      "ascent": 13,
+      "height": 256,
+      "chars": [
+        "\ue904"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobblebuilder:gui/menu_evs.png",
+      "ascent": 13,
+      "height": 256,
+      "chars": [
+        "\ue905"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobblebuilder:gui/menu_nature.png",
+      "ascent": 13,
+      "height": 256,
+      "chars": [
+        "\ue906"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\ue0f0": -8
+      }
+    }
+  ]
+}
